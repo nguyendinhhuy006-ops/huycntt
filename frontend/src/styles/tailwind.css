@@ -1,0 +1,4 @@
+/* Nạp tiện ích Tailwind sau CSS giao diện hiện có. */
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);

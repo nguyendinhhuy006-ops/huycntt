@@ -1,0 +1,43 @@
+.connection-screen {
+  background: #f4f7fb;
+  color: #173a64;
+}
+.password-panel {
+  width: min(100%, 540px);
+}
+.password-panel .field {
+  margin-top: 16px;
+}
+.sync-overlay {
+  position: fixed;
+  inset: 0;
+  background: #102b4d55;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  cursor: progress;
+}
+.sync-overlay span {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 40px #0002;
+}
+.connection-warning {
+  padding: 10px 20px;
+  background: #fff1d1;
+  color: #734700;
+}
+.connection-tools {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.connection-tools button {
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .connection-tools .sync-label {
+    display: none;
+  }
+}
